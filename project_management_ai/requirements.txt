@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+prisma
+psycopg2-binary
+supabase
+requests
+slack_sdk
+apscheduler
+python-dotenv
+openai
+pydantic
